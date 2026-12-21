@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="james avatar">
+  <rect width="160" height="160" fill="#FFE4E9"/>
+  <circle cx="80" cy="86" r="70" fill="#ffffff" opacity="0.35"/>
+  
+  <path d="M20 160c0-32 25-55 60-55s60 23 60 55z" fill="#2AA7A0"/>
+  <rect x="70" y="94" width="20" height="24" rx="10" fill="#F2B48C"/>
+  <path d="M70 99c6 5 14 5 20 0v10c-6 4-14 4-20 0z" fill="#000" opacity="0.08"/>
+  <circle cx="49" cy="74" r="6" fill="#F2B48C"/>
+  <circle cx="111" cy="74" r="6" fill="#F2B48C"/>
+  <ellipse cx="80" cy="72" rx="31" ry="34" fill="#F2B48C"/>
+  <path d="M48 68c2-24 14-40 32-40s30 16 32 40c-9-11-19-16-32-14-13-2-23 3-32 14z" fill="#6B3F2A"/>
+  <circle cx="68" cy="73" r="3.4" fill="#2E2540"/>
+  <circle cx="92" cy="73" r="3.4" fill="#2E2540"/>
+  <circle cx="59" cy="82" r="5" fill="#E85D75" opacity="0.18"/>
+  <circle cx="101" cy="82" r="5" fill="#E85D75" opacity="0.18"/>
+  <path d="M71 86q9 8 18 0" fill="none" stroke="#2E2540" stroke-width="3" stroke-linecap="round"/>
+  <path d="M62 111l18 14 18-14" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+</svg>

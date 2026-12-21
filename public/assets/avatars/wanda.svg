@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="wanda avatar">
+  <rect width="160" height="160" fill="#FFF3C4"/>
+  <circle cx="80" cy="86" r="70" fill="#ffffff" opacity="0.35"/>
+  <path d="M42 78c0-34 15-52 38-52s38 18 38 52v24c0 10-5 18-13 24l-8-8c6-6 9-14 9-22H54c0 8 3 16 9 22l-8 8c-8-6-13-14-13-24z" fill="#6B3F2A"/>
+  <path d="M20 160c0-32 25-55 60-55s60 23 60 55z" fill="#7B52AB"/>
+  <rect x="70" y="94" width="20" height="24" rx="10" fill="#E0A06E"/>
+  <path d="M70 99c6 5 14 5 20 0v10c-6 4-14 4-20 0z" fill="#000" opacity="0.08"/>
+  <circle cx="49" cy="74" r="6" fill="#E0A06E"/>
+  <circle cx="111" cy="74" r="6" fill="#E0A06E"/>
+  <ellipse cx="80" cy="72" rx="31" ry="34" fill="#E0A06E"/>
+  <path d="M47 72c2-26 15-42 33-42s31 16 33 42c-6-8-12-12-18-12-4 8-12 12-20 10-8 2-16-2-20-10-6 0-12 4-18 12z" fill="#6B3F2A"/>
+  <circle cx="68" cy="73" r="3.4" fill="#2E2540"/>
+  <circle cx="92" cy="73" r="3.4" fill="#2E2540"/>
+  <circle cx="59" cy="82" r="5" fill="#E85D75" opacity="0.18"/>
+  <circle cx="101" cy="82" r="5" fill="#E85D75" opacity="0.18"/>
+  <path d="M71 86q9 8 18 0" fill="none" stroke="#2E2540" stroke-width="3" stroke-linecap="round"/>
+  <path d="M62 111l18 14 18-14" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+</svg>
